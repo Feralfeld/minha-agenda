@@ -1,0 +1,8 @@
+Tamanho,Horas Base,Pontos Sugeridos,Descrição,Critério de Corte (dividir?),Exemplos
+XS,1,1,Alteração muito pequena / ajuste,>1 dia não pode ser XS,Copy; label; ajuste CSS
+S,4,2,Pequena story ou endpoint simples,Se >6h avaliar M,Form simples; endpoint CRUD
+M,8,5,Story com lógica moderada ou 1-2 telas,Se >12h quebrar em 2,Lista + detalhe simples
+L,16,8,Feature com múltiplas regras / integrações,Se >20h dividir,Checkout básico
+XL,32,13,Bloco grande (quebrar se possível),Idealmente evitar no backlog,Refator grande módulo
+
+Conversão Horas → Pontos: tabela baseada em Fibonacci simplificada. Ajustar após 1ª calibração.

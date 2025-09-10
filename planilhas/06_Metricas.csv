@@ -1,0 +1,8 @@
+Métrica,Tipo (AARRR),Definição,Fórmula,Meta Inicial,Frequência,Fonte Dados,Ferramenta,Alerta Threshold,Responsável,Observações
+Conversão Cadastro,Aquisição,% visitantes que criam conta,(Novas contas / Visitantes)*100,30%,Semanal,Analytics Web/Mobile,GA4,<20% 2 semanas,PM,Ajustar meta após 1º mês
+Ação Principal (Activation),Ativação,% usuários ativos que executam ação principal,(Usuários que executam / Usuários ativos)*100,40%,Semanal,Eventos App,Mixpanel,<30% 2 semanas,PM,Definir ação principal clara
+Retenção D30,Retenção,% usuários que retornam após 30 dias,(Usuários D30 / Usuários novos)*100,25%,Mensal,Banco + Eventos,Data Warehouse,<20% mês,Data,Tracking confiável
+Tempo Fluxo Principal,Ativação,Minutos ou segundos do início ao fim,Tempo médio por sessão,<=120s,Semanal,Eventos UX,Analytics,p95 >180s,Data,Otimizar gargalos
+Erro Crítico Taxa,Qualidade,% sessões com erro crítico,(Sessões com erro / Total sessões)*100,<1%,Semanal,Logs + APM,Observability,>2% 1 semana,Tech Lead,Monitorar logs
+Custo por Usuário Ativo,Financeiro,Capex acumulado / usuários ativos,Capex / Usuários ativos,Reduzir 10%/mês,Mensal,Financeiro + Analytics,Planilha,>Meta 2 meses,Financeiro,Rever custos
+NPS (Net Promoter Score, opcional),Engajamento,Medição satisfação,(% Promotores - % Detratores),>=30,Mensal,Pesquisa In-App,Form interno,<10,PM,Ativar após R2

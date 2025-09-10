@@ -1,0 +1,18 @@
+Item,Tipo,Fase,Cálculo,Qtd Horas,Valor Hora,% Alocação,Subtotal,Risco (%),Valor Risco,Total,Custo Mensal Projetado,Recorrente (Mês),Data Início,Data Fim,Notas
+Desenvolvimento,Capex,Build,Soma horas backlog,200,140,100%,28000,15,4200,32200,,,-, -,Inclui backend + mobile
+Design,Capex,Discovery/Build,Estimado por telas,40,130,100%,5200,10,520,5720,,,-, -,Fluxos principais
+QA/Testes,Capex,Build,20% horas dev,40,110,50%,4400,10,440,4840,,,-, -,Automatizar depois
+Gestão Produto,Capex,Discovery/Build,Alocação parcial,60,150,40%,9000,10,900,9900,,,-, -,Backlog + descoberta
+Infra Inicial,Opex,Setup,Setup cloud,,, ,1200,0,0,1200,1200,1200,2025-09,2025-09,DB + storage + CDN
+Taxa Apple,Capex,Setup,Fixa anual,,, ,500,0,0,500,,500,2025-09,2025-09,App Store
+Taxa Google,Capex,Setup,Única,,, ,25,0,0,25,, ,2025-09,2025-09,Play Store
+Emails (Transacional),Opex,Operação,Após MVP,,, ,0,0,0,0,100,100,2025-11,2026-10,Ativar quando onboarding
+Push Notifications,Opex,Escala,Estimativa,,, ,0,0,0,0,150,150,2025-12,2026-10,Após engajamento
+Monitoramento/Logs,Opex,Build/Operação,Serviço externo,,, ,300,0,0,300,300,300,2025-10,2026-10,Stack observabilidade
+Total Geral,,,,,,, ,,, ,,, ,,
+
+Fórmulas sugeridas (no Sheets):
+- Subtotal = Qtd Horas * Valor Hora (quando aplicável)
+- Valor Risco = Subtotal * (Risco (%)/100)
+- Total = Subtotal + Valor Risco
+- Custo Mensal Projetado: distribuir Total pelos meses da Fase

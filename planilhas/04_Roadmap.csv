@@ -1,0 +1,5 @@
+Release,Trimestre,Objetivo,Métrica Alvo,Escopo Chave,Critério Go/No-Go,Jan,Fev,Mar,Abr,Notas
+R1,Q1,Fundação: Identidade + Catálogo,Conversão cadastro >=30%,Auth (A1,A2), Catálogo (C1,C2),Cadastro funcional + catálogo rápido (p90 <2s),Planejar,Desenvolver,Refinar/Testing,Lançar MVP,Coletar baseline métricas
+R2,Q2,Valor Principal: Fluxo + Busca,Ação principal >=40%,Checkout prep (P1), Busca (CX1),Fluxo completo sem erros críticos p95,<-,Planejar,Desenvolver,Refinar/Testing,Lançar,Adicionar tracking evento
+R3,Q2,Monetização & Engajamento,Início receita / Retenção D30 >=25%,Pagamentos + Notificações,Nenhum bug blocker + taxa erro <1%,Planejar,Desenvolver,Refinar/Testing,Lançar,Campanhas ativação
+R4,Q3,Escala & Otimização,Reduzir tempo fluxo <90s,Performance + Observabilidade + Ajustes,Erro crítico <0.5% e p95 latência <800ms,Planejar,Desenvolver,Refinar/Testing,Lançar,Preparar growth

@@ -1,0 +1,6 @@
+Risco,Categoria,Probabilidade,Impacto,Severidade (PxI),Tendência,Impacto Financeiro Estimado,Plano Mitigação,Plano Contingência,Data Revisão,Status Mitigação,Dono,Status
+Atraso aprovação loja,Operacional,Médio,Alto,12,Estável,Medium,Submeter builds cedo,Priorizar Web provisoriamente,2025-09-30,Em execução,PM,Aberto
+Escopo crescendo (scope creep),Produto,Alto,Médio,12,Subindo,High,Gate quinzenal + definição de pronto,Travar inclusão sem trade-off,2025-09-25,Parcial,PM,Aberto
+Integração pagamento complexa,Técnico,Médio,Alto,12,Estável,Medium,Prova sandbox na R1,Provedor alternativo,2025-09-28,Planejado,Tech Lead,Aberto
+Falhas performance catálogo,Técnico,Médio,Médio,9,Subindo,Medium,Testes carga + tracing,Ligar cache/CDN,2025-09-26,Planejado,Dev,Aberto
+Rotatividade colaborador chave,Organizacional,Baixo,Alto,8,Estável,High,Documentar e parear,Freelancer backup,2025-09-30,Em execução,HR,Aberto
