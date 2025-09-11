@@ -1,0 +1,8 @@
+Tamanho,Horas Base,Dias,Valores,Descrição,Critério de Corte (dividir?)
+XS,8,2,"1.071,43",Alteração muito pequena / ajuste,>1 dia não pode ser XS
+S,16,3,"1.607,14",Pequena story ou endpoint simples,Se >6h avaliar M
+M,24,5,"2.678,57",Story com lógica moderada ou 1-2 telas,Se >12h quebrar em 2
+L,32,6,"3.214,29",Feature com múltiplas regras / integrações,Se >20h dividir
+XL,40,7,"3750,0",Bloco grande (quebrar se possível),Idealmente evitar no backlog
+,6,1,"535,71",,
+,,30,"15000,0"
